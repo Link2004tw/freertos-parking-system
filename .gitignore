@@ -1,0 +1,25 @@
+# --- Keil uVision build outputs ---
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.htm
+*.dep
+*.map
+
+# --- FCARM auto-generated ROM image ---
+/main
+Auto_FcArm_Cmd*
+
+# --- uVision auto-generated / per-user state ---
+EventRecorderStub.scvd
+*.uvguix.*
+*.bak
+*.Bak
+
+# --- project working notes ---
+tasks.md
+description.md
