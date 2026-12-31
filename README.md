@@ -1,5 +1,7 @@
 # FreeRTOS Parking System
 
+**Live interactive demo:** [link2004tw.github.io/projects/freertos-parking-system/](https://link2004tw.github.io/projects/freertos-parking-system/) — browser simulation of the documented gate logic (no board needed).
+
 A compact embedded parking-management system for the **Tiva C Series LaunchPad**
 (TM4C123GH6PM), built on **FreeRTOS**. It models a single-barrier parking garage:
 entry control, a shared spot count, a gate state machine, and obstacle safety —
